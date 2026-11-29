@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.encabezado {
+    background: #0f172a;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.encabezado a {
+    color: white;
+    text-decoration: none;
+}
+
+.contenedor {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.formulario-card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.formulario-card h2 {
+    margin-bottom: 12px;
+    color: #0f172a;
+}
+
+.descripcion {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.progreso {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.paso {
+    padding: 12px 8px;
+    text-align: center;
+    background: #e2e8f0;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.paso.activo {
+    background: #2563eb;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .encabezado {
+        padding: 18px;
+    }
+
+    .formulario-card {
+        padding: 22px;
+    }
+
+    .paso {
+        font-size: 11px;
+    }
+}
+
+
+.campo {
+    margin: 22px 0;
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+#contenidoFormulario button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+#contenidoFormulario button:hover {
+    background: #1d4ed8;
+}
+
+
+.campo textarea {
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+.resumen {
+    background: #f1f5f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 25px 0;
+}
+
+.resumen h4 {
+    margin-bottom: 12px;
+}
+
+.resumen p {
+    margin: 8px 0;
+}
+
+.exito {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.exito h3 {
+    color: #15803d;
+    margin-bottom: 15px;
+}
+
+.exito a {
+    display: inline-block;
+    margin-top: 20px;
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+

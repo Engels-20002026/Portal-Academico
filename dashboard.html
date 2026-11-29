@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Principal | Portal Académico</title>
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <span class="brand-icon">🎓</span>
+            <div>
+                <h2>Portal Académico</h2>
+                <small>Panel de proyectos</small>
+            </div>
+        </div>
+
+        <button id="logoutBtn" class="logout-btn">
+            Cerrar sesión
+        </button>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <p class="eyebrow">PANEL PRINCIPAL</p>
+            <h1>Bienvenido a mi Portal Académico</h1>
+            <p>
+                Desde aquí puedes acceder a todos mis proyectos
+                y ejercicios desarrollados durante el semestre.
+            </p>
+        </section>
+
+        <section class="projects-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Mis proyectos</h2>
+                    <p>Selecciona el proyecto que deseas visitar.</p>
+                </div>
+                <span class="project-count">06 PROYECTOS</span>
+            </div>
+
+            <div id="projectsContainer" class="projects-grid"></div>
+        </section>
+
+        <footer>
+            <p>Portal Académico Personal © 2026</p>
+            <p>Desarrollado como proyecto integrador</p>
+        </footer>
+
+    </main>
+
+    <script src="assets/js/dashboard.js"></script>
+
+</body>
+</html>

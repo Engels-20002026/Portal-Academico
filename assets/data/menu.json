@@ -1,0 +1,49 @@
+
+{
+    "titulo": "Portal Académico Personal",
+    "descripcion": "Plataforma centralizada de proyectos académicos",
+    "proyectos": [
+        {
+            "id": 1,
+            "titulo": "Página Web Personal",
+            "descripcion": "Mi biografía y presentación personal desarrollada en HTML.",
+            "icono": "👤",
+            "url": "https://engels-20002026.github.io/biografia-federico/"
+        },
+        {
+            "id": 2,
+            "titulo": "Biografía y Horario",
+            "descripcion": "Página personal con mi horario académico organizado en una tabla.",
+            "icono": "📅",
+            "url": "https://engels-20002026.github.io/Biografia2/"
+        },
+        {
+            "id": 3,
+            "titulo": "102 Etiquetas HTML",
+            "descripcion": "Catálogo educativo de 102 etiquetas del lenguaje HTML.",
+            "icono": "💻",
+            "url": "https://engels-20002026.github.io/Etiquetas/"
+        },
+        {
+            "id": 4,
+            "titulo": "Banco XX",
+            "descripcion": "Diseño de una página bancaria con menús y funcionalidades.",
+            "icono": "🏦",
+            "url": "https://engels-20002026.github.io/Banco-unico/"
+        },
+        {
+            "id": 5,
+            "titulo": "Menú Dinámico",
+            "descripcion": "Implementación de un menú dinámico utilizando JSON.",
+            "icono": "📋",
+            "url": "https://engels-20002026.github.io/Menu-Dinamico/"
+        },
+        {
+            "id": 6,
+            "titulo": "Chatbot Inteligente UASD",
+            "descripcion": "Asistente virtual para consultar el Estatuto Orgánico de la UASD.",
+            "icono": "🤖",
+            "url": "https://engels-20002026.github.io/UASD-Inteligente/"
+        }
+    ]
+}
